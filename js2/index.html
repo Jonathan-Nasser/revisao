@@ -9,13 +9,15 @@
 
     <h1>JavaScript</h1>
 
-    <input type="text" id="input" placeholder="Digite aqui">
+    <input type="text" id="input" placeholder="Digite aqui" onkeypress="digitouNoInput()">
 
     <p>Começando nossa Jornada para aprender</p>
 
     <p class="teste">A linguaguem mais <b>versátil</b> do mundo</p>
 
-    <button>Clique Aqui</button>
+    <p id="paragrafo">Esse é o parágrafo que vamos alterar</p>
+
+    <button class="botao" onclick="cliqueiNoBotao()">Clique Aqui</button>
 
 </body>
 
@@ -28,8 +30,7 @@
 
    p {
         color: red;
-        font-size: 20px;
-        visibility: hidden;
+        font-size: 20px;       
     }
 
     button {
